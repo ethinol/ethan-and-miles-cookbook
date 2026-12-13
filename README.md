@@ -1,0 +1,1 @@
+Simple website to list and recall recipes made by Ethan and Miles. Created as a replacment to a physical cookbook to collaborate together into one web recipe page.
